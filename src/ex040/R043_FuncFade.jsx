@@ -1,0 +1,19 @@
+import React, { useState } from 'react';
+import { Button, Fade } from 'reactstrap';
+
+const R043_FuncFade = () => {
+    const [fadeInOut, setFadeInOut] = useState(true);
+
+    //const toggle = () => setFadeInOut(!fadeInOut);
+
+    return (
+        <div>
+            <Button color="success" onClick={() => setFadeInOut(!fadeInOut)}>Fade In/Out</Button>
+            <Fade in={fadeInOut} tag="h1">
+                여기가 Fade In/Out 되는 영역입니다.
+            </Fade>
+        </div>
+    );
+};
+
+export default R043_FuncFade;
